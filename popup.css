@@ -1,0 +1,37 @@
+:root {
+    color-scheme: light dark;
+    font: 14px/1.45 system-ui, sans-serif;
+    color: #172136;
+    background: #f3f7fc;
+}
+
+body {
+    box-sizing: border-box;
+    width: 260px;
+    margin: 0;
+    padding: 16px;
+}
+
+header { display: flex; align-items: center; gap: 9px; }
+h1 { margin: 0; font-size: 18px; }
+p { margin: 12px 0; }
+
+button {
+    width: 100%;
+    min-height: 38px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    background: #172136;
+    color: #fff;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+button:disabled { opacity: .65; cursor: default; }
+button:focus-visible { outline: 2px solid #138f8b; outline-offset: 3px; }
+
+@media (prefers-color-scheme: dark) {
+    :root { background: #172136; color: #f3f7fc; }
+    button { background: #b9f5ed; color: #122642; }
+}

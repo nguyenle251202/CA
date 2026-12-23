@@ -1,0 +1,14 @@
+CÀI AUTOCA TRÊN CHROME HOẶC EDGE
+
+1. Mở chrome://extensions/ trên Chrome hoặc edge://extensions/ trên Edge.
+2. Bật Chế độ nhà phát triển (Developer mode).
+3. Bấm Tải tiện ích đã giải nén (Load unpacked), rồi chọn C:\MyApplications\CA.
+4. Nếu đang bật script AutoCA cũ trong Tampermonkey, hãy tắt script đó rồi tải lại trang vé.
+
+SỬ DỤNG
+
+• Mở menu Tiện ích, chọn AutoCA rồi bấm Mở trang vé. Bạn có thể ghim biểu tượng CA lên thanh công cụ.
+• Đăng nhập vào trang vé như bình thường. Khi bảng AutoCA hiện ở góc dưới bên phải, nhập số vé và bấm Bật tự động mua.
+• Kéo tiêu đề AutoCA để đổi vị trí. Bấm dấu − để thu nhỏ, rồi bấm nút tròn CA hoặc chọn Hiện bảng AutoCA từ biểu tượng tiện ích để mở lại.
+• Thứ Sáu theo giờ Việt Nam có ô Chỉ săn vé 35.000 ₫. Đánh dấu vào ô để chỉ mua vé ở mức giá này đến hết thứ Sáu.
+• Giữ tab trang vé mở trong lúc chờ. Bấm Dừng để kết thúc lượt chờ. Nếu một giao dịch đang xử lý, AutoCA sẽ chờ kết quả giao dịch đó.
